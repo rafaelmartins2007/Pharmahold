@@ -16,7 +16,7 @@ public class Gestor {
     //adicionar_compra(int idcliente, HistoricoCompras compra)
     public void adicionar_compra(int idcliente, HistoricoCompras compra){
         for(int i  = 0; i < cliente.length; i++){
-            if()
+            //if()
         }
     }
     //clientes[i].adicionarCompra(copmra)
